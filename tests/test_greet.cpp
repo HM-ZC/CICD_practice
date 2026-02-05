@@ -16,7 +16,7 @@ static int expect_eq(const std::string& got, const std::string& expected, const 
 int main() {
     int fails = 0;
 
-    fails += expect_eq(hello::greet("Laura"), "Hello, Laura!", "greet(name)");
+    fails += expect_eq(hello::greet("Laura"), "Hello, WRONG!", "greet(name)");
     fails += expect_eq(hello::greet(""), "Hello, world!", "greet(empty)");
 
     if (fails == 0) {
