@@ -1,0 +1,34 @@
+.idea
+# Build
+/build/
+/cmake-build-*/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# Packaging
+*.zip
+*.tar.gz
+*.tgz
+*.deb
+*.rpm
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
